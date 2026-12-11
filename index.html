@@ -1,292 +1,165 @@
-<<<<<<< HEAD:HTML/index.html
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!doctype html>
+<html lang="pl">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <link rel="shortcut icon" href="Снимок_экрана_2026-02-28_162939-removebg-preview.png" type="image/x-icon">
-    <title>Портфолио</title>
-</head>
-<body>
-<section class="hero" id="Главная">
-    <header class="flex" id="Header">
-        <div class="hero-content">
-            <div class="hero-text"> 
-                <div class="logo-con">
-                    <img src="Снимок_экрана_2026-02-28_162939-removebg-preview.png" alt="лого" class="logo">
-                    <h1>Моё портфолио</h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Blanditiis, aut!</p>
-                    <button>клатс клатс</button>
-                </div>
-            
-    <nav> 
-        <ul class="nav-links">
-            <li><a href="#Главная">Главная</a></li>
-            <li><a href="#About">About me</a></li>
-            <li><a href="#Проекты">Проекты</a></li>
-            <li><a href="#Навыки">Навыки</a> </li>
-            <li><a href="#Резюме">Резюме</a></li>
-            <li><a href="#Контакты">Контакты</a></li>
-        </ul>
-    </nav>
-</header>
-            </div>
-        </div>
-</div>
-    <main>
-        <section id="About" class="container">
-            <article>
-                <div class="hero-content">
-                <h3>About me</h3>
-                <p>Я ученик польского техникоума. Учусь на  Програмист</p>
-                </div>
-            </article>
-        </section>
-    <section id="Проекты" class="container">
-        <article>
-            <p>Минимум 3 проекта</p>
-            <p>Каждая карточка:</p>
-            <p>Заголовок</p>
-            <p>Описание</p>
-            <p>Кнопка</p>
-            <p>Flexbox</p>
-            <p>hover эффект</p>
-
-            <button>клатс клатс</button>
-
-        </article>
-    </section>
-    <section class="flex">
-        <article>
-            <h3></h3>
-            <p>...</p>
-        </article>
-    </section>
-        <section id="Навыки" class="container">
-        <article>
-            <h3>Навыки</h3>
-            <p>Карточки навыков</p>
-            <p>Flexbox</p>
-            <p>Минимум 6 карточек</p>
-            <p>gap</p>
-            <p>Адаптив: на мобилке в столбик</p>
-        </article>
-    </section>
-    <section class="flex">
-        <article>
-            <h3> </h3>
-            <p>...</p>
-        </article>
-    </section>
-        <section id="Резюме" class="container">
-        <article>
-            <h3>Резюме</h3>
-            <p>что то тут будет  </p>
-        </article>
-    </section>
-    <section class="flex">
-        <article>
-            <h3></h3>
-            <p>...</p>
-        </article>
-    </section>
-    </main>
-    <footer id="Контакты" class="container">
-        <h3>Мои контакты</h3>
-        <ul class="box">
-                <li><a href="tel:+934894">934894</a></li>
-                <li><a href="mailto:example@mail.com">Напишите нам</a></li>
-                <li><a href="https://github.com/MikaDazai">Git</a></li>
-            <div class="box">
-
-            </div>
-        </ul>
-    </footer>
-</section>
-</body>
-</html>
-=======
-﻿<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" type="text/css" href="ff.css" />
-    <link
-      rel="shortcut icon"
-      href="РЎРЅРёРјРѕРє_СЌРєСЂР°РЅР°_2026-02-28_162939-removebg-preview.png"
-      type="image/x-icon"
-    />
-    <title>Portfolio</title>
+    <meta name="description" content="Mykhailo Atamaniuk — początkujący programista i frontend developer z Polski.">
+    <title>Mykhailo Atamaniuk — Programista</title>
+    <link rel="stylesheet" href="ff.css">
   </head>
   <body>
-    <section class="hero-image" id="home">
-      <div class="hero-text">
-        <div class="language-switcher" aria-label="Language switcher">
-          <button class="lang-btn active" type="button" data-lang="en">EN</button>
-          <button class="lang-btn" type="button" data-lang="uk">UKR</button>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Wróć na górę" data-i18n-aria-label="brandHome"><span class="brand-mark">M</span><span>Mykhailo Atamaniuk</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav"><span data-i18n="menu">Menu</span></button>
+      <nav id="main-nav" class="nav" aria-label="Nawigacja główna" data-i18n-aria-label="navLabel">
+        <div class="language-switcher" role="group" aria-label="Wybierz język" data-i18n-aria-label="languageLabel">
+          <button type="button" class="language-button" data-language="pl" aria-pressed="true">PL</button>
+          <button type="button" class="language-button" data-language="uk" aria-pressed="false">UKR</button>
+          <button type="button" class="language-button" data-language="en" aria-pressed="false">EN</button>
         </div>
-        <h1 data-i18n="heroTitle">I am Atamaniuk Mykhailo</h1>
-        <p class="hero-subtitle" data-i18n="heroSubtitle">
-          Frontend beginner, creative student, and future IT specialist.
-        </p>
-        <p class="hero-description" data-i18n="heroDescription">
-          I create simple and modern websites, study design, and grow in web development,
-          digital creativity, and content creation.
-        </p>
-        <nav class="navbar">
-          <ul class="nav-links">
-            <li><a href="#home" data-i18n="navHome">Home</a></li>
-            <li><a href="#about" data-i18n="navAbout">About me</a></li>
-            <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
-            <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
-            <li><a href="#resume" data-i18n="navResume">Resume</a></li>
-            <li><a href="#contacts" data-i18n="navContacts">Contacts</a></li>
-          </ul>
-        </nav>
-      </div>
-    </section>
-    <main>
-      <section id="about" class="container">
-        <div class="hero-content">
-          <h2 data-i18n="aboutTitle">About me</h2>
-          <p data-i18n="aboutText">
-            My name is Atamaniuk Mykhailo, I am 17 years old. I am originally
-            from Donetsk, and because of the war I moved to Vyshneve, Kyiv
-            region. Now I study in the 11th grade and plan to connect my future
-            with IT, design, and web development.
+        <a href="#about" data-i18n="navAbout">O mnie</a><a href="#skills" data-i18n="navSkills">Umiejętności</a><a href="#projects" data-i18n="navProjects">Projekty</a><a href="#contact" data-i18n="navContact">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> <span data-i18n="availability">Otwart(y) na staże i stanowiska juniorskie</span></p>
+          <h1><span data-i18n="heroTitleOne">Tworzę czytelne interfejsy.</span><br><em data-i18n="heroTitleTwo">Uczę się, tworząc.</em></h1>
+          <p class="hero-lead">
+            <span data-i18n="heroLeadStart">Nazywam się Mykhailo i jestem początkującym programistą uczącym się w prywatnym technikum</span>
+            <strong data-i18n="school">Awans w Polsce.</strong>
+            <span data-i18n="heroLeadEnd">Tworzę praktyczne projekty internetowe i korzystam z vibe codingu oraz narzędzi AI, by szybciej prototypować — jednocześnie testuję i dopracowuję rozwiązania oraz odpowiadam za efekt.</span>
           </p>
-        </div>
-      </section>
-      <section id="projects" class="container">
-        <h2 data-i18n="projectsTitle">Projects</h2>
-        <div class="container-card">
-          <article class="project-card">
-            <h3>Flash Digital Agency</h3>
-            <p data-i18n="project1Text">
-              I took part in building a marketing strategy for the agency,
-              helped create a sales funnel, and worked with positioning, target
-              audience, and creative ideas for social media promotion.
-            </p>
-            <a
-              href="https://mikadazai.github.io/Cripto-Bit/"
-              class="demo-btn"
-              data-i18n="demoBtn"
-              >Demo</a
-            >
-            <a
-              href="https://github.com/MikaDazai/Cripto-Bit"
-              class="code-btn"
-              data-i18n="codeBtn"
-              >Code</a
-            >
-          </article>
-          <article class="project-card">
-            <h3 data-i18n="project2Title">BeatiMafia Website Administrator</h3>
-            <p data-i18n="project2Text">
-              I added and updated products in the catalog, worked with the CMS,
-              organized categories and brands, and helped keep site content
-              clear and useful for visitors.
-            </p>
-            <a href="#" class="demo-btn" data-i18n="demoBtn">Demo</a>
-            <a href="#" class="code-btn" data-i18n="codeBtn">Code</a>
-          </article>
-          <article class="project-card">
-            <h3 data-i18n="project3Title">Personal Portfolio</h3>
-            <p data-i18n="project3Text">
-              This project is my personal portfolio website where I present my
-              skills, projects, and growth in frontend development and design.
-            </p>
-            <a href="#" class="demo-btn" data-i18n="demoBtn">Demo</a>
-            <a href="#" class="code-btn" data-i18n="codeBtn">Code</a>
-          </article>
-        </div>
-      </section>
-      <section id="skills" class="container">
-        <h2 class="glitch" data-i18n="skillsTitle" data-text="Skills">Skills</h2>
-        <div class="skills-container">
-          <div class="skill-card">
-            <h3 data-i18n="softSkillsTitle">Soft skills</h3>
-            <ul>
-              <li data-i18n="softSkill1">Teamwork</li>
-              <li data-i18n="softSkill2">Fast learning</li>
-              <li data-i18n="softSkill3">Creative thinking</li>
-              <li data-i18n="softSkill4">Responsibility</li>
-              <li data-i18n="softSkill5">Initiative</li>
-              <li data-i18n="softSkill6">Time management</li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3 data-i18n="hardSkillsTitle">Hard skills</h3>
-            <ul>
-              <li>HTML, CSS, JavaScript</li>
-              <li data-i18n="hardSkill2">Python (basic)</li>
-              <li>Figma (UI/UX)</li>
-              <li data-i18n="hardSkill4">Marketing / SMM</li>
-              <li>Canva, CapCut</li>
-              <li data-i18n="hardSkill6">Video editing</li>
-            </ul>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="exploreProjects">Zobacz projekty</span> <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="https://github.com/MikaDazai" target="_blank" rel="noreferrer"><span data-i18n="githubProfile">Profil GitHub</span> <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+        <aside class="hero-card reveal" aria-label="Podsumowanie profilu" data-i18n-aria-label="profileSummary">
+          <div class="card-grid" aria-hidden="true"></div>
+          <div class="status-row"><span class="status-dot"></span><span data-i18n="locationAwans">Polska · Awans</span></div>
+          <div class="portrait"><span class="portrait-code">&lt;/&gt;</span></div>
+          <div class="identity"><p>Mykhailo Atamaniuk</p><span>MikaDazai</span></div>
+          <dl class="profile-meta">
+            <div><dt data-i18n="focus">Kierunek</dt><dd>Frontend</dd></div>
+            <div><dt data-i18n="level">Poziom</dt><dd>Junior</dd></div>
+          </dl>
+        </aside>
       </section>
-      <section id="resume" class="container">
-        <h2 class="glitch" data-i18n="resumeTitle" data-text="Resume">Resume</h2>
-        <ul class="resume-info">
-          <li data-i18n="resumeLocation">Location: Poland</li>
-          <li data-i18n="resumeDirection">Direction: Frontend / UI / Marketing</li>
-          <li data-i18n="resumeLevel">Level: Junior</li>
-        </ul>
-        <p data-i18n="resumeText1">
-          I am a beginner frontend developer and content specialist who combines
-          technical skills with an understanding of marketing. I have experience
-          creating websites, working with UI/UX design, and making content for
-          social media.
-        </p>
-        <p data-i18n="resumeText2">
-          I have participated in marketing strategy creation, sales funnel
-          planning, and website administration. I work with HTML, CSS, basic
-          JavaScript, and Figma.
-        </p>
-        <p data-i18n="resumeText3">
-          I learn quickly, treat tasks responsibly, and want to keep growing in
-          web development and digital marketing.
-        </p>
-        <a href="resume.pdf" download class="demo-btn" data-i18n="downloadCv"
-          >Download CV</a
-        >
+
+      <section id="about" class="about section-shell">
+        <div class="section-heading reveal"><p class="section-index">01 / <span data-i18n="aboutLabel">O mnie</span></p><h2><span data-i18n="aboutTitleOne">Ciekawość w działaniu.</span><br><span data-i18n="aboutTitleTwo">Nauka przez praktykę.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-main reveal">
+            <p data-i18n="aboutText">Rozwijam się w tworzeniu stron i treści cyfrowych: HTML, CSS, JavaScript, podstawy Pythona, UI oraz administracja stronami. Obecnie poszerzam wiedzę informatyczną w Polsce.</p>
+            <p data-i18n="aiText">Otwarcie korzystam z vibe codingu, Claude i agentów AI, aby szybciej sprawdzać pomysły, prototypować i automatyzować powtarzalne zadania. AI to narzędzie, nie autopilot: łączę elementy projektu, debuguję logikę, testuję działanie i odpowiadam za efekt.</p>
+          </div>
+          <dl class="facts reveal">
+            <div><dt data-i18n="location">Lokalizacja</dt><dd data-i18n="poland">Polska</dd></div>
+            <div><dt data-i18n="education">Edukacja</dt><dd data-i18n="schoolName">Prywatne technikum Awans</dd></div>
+            <div><dt data-i18n="direction">Kierunek</dt><dd>Frontend / UI / Web</dd></div>
+            <div><dt data-i18n="languages">Języki</dt><dd data-i18n="languageNames">ukraiński · polski · angielski</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="skills" class="skills section-shell">
+        <div class="section-heading reveal"><p class="section-index">02 / <span data-i18n="skillsLabel">Umiejętności</span></p><h2 data-i18n="skillsTitle">Narzędzia i sposób pracy</h2></div>
+        <div class="skills-grid">
+          <article class="skill-panel reveal">
+            <p class="panel-label" data-i18n="hardSkills">Umiejętności twarde / narzędzia</p>
+            <ul class="tag-list"><li>HTML</li><li>CSS</li><li>JavaScript</li><li data-i18n="pythonBasics">Python · podstawy</li><li data-i18n="responsiveUi">Responsywne UI</li><li>Git / GitHub</li><li>Figma · UI/UX</li><li>CMS</li><li>Canva</li><li>CapCut</li><li data-i18n="videoEditing">Montaż wideo</li><li data-i18n="marketing">Marketing / SMM</li></ul>
+          </article>
+          <article class="skill-panel reveal">
+            <p class="panel-label" data-i18n="aiWorkflow">Praca z AI</p>
+            <ol class="workflow">
+              <li><span>01</span><div><strong data-i18n="stepDefine">Określam cel</strong><small data-i18n="stepDefineText">Wymagania i sytuacje brzegowe</small></div></li>
+              <li><span>02</span><div><strong data-i18n="stepPrototype">Prototypuję</strong><small data-i18n="stepPrototypeText">Claude i wsparcie agentów AI</small></div></li>
+              <li><span>03</span><div><strong data-i18n="stepReview">Weryfikuję</strong><small data-i18n="stepReviewText">Kod, UX i jakość działania</small></div></li>
+              <li><span>04</span><div><strong data-i18n="stepValidate">Testuję i poprawiam</strong><small data-i18n="stepValidateText">Sprawdzam efekt przed publikacją</small></div></li>
+            </ol>
+          </article>
+          <article class="skill-panel reveal">
+            <p class="panel-label" data-i18n="softSkills">Umiejętności miękkie</p>
+            <div class="soft-skills"><span data-i18n="fastLearning">Szybkie uczenie się</span><span data-i18n="responsibility">Odpowiedzialność</span><span data-i18n="initiative">Inicjatywa</span><span data-i18n="teamwork">Praca zespołowa</span><span data-i18n="creativeThinking">Kreatywne myślenie</span><span data-i18n="timeManagement">Zarządzanie czasem</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section-shell">
+        <div class="section-heading projects-heading reveal">
+          <div><p class="section-index">03 / <span data-i18n="projectsLabel">Projekty</span></p><h2 data-i18n="projectsTitle">Wybrane projekty</h2></div>
+          <p data-i18n="projectsIntro">Praktyczne projekty i eksperymenty — od platformy krypto i serwisu filmowego po narzędzia osobiste.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-preview preview-nexus">
+              <div class="browser-bar"><span></span><span></span><span></span></div>
+              <div class="preview-content nexus-preview">
+                <div><small data-i18n="today">Dzisiaj</small><strong data-i18n="goodMorning">Dzień dobry.</strong></div>
+                <div class="metric"><small data-i18n="netBalance">Saldo</small><strong>PLN 0.00</strong></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-topline"><p>01 / <span data-i18n="personalTool">Narzędzie osobiste</span></p><span>2026</span></div>
+              <h3>NEXUS</h3>
+              <p data-i18n="nexusDescription">Zbudowałem osobisty workspace do finansów i pracy, stawiając na czytelny pulpit i przechowywanie danych w przeglądarce.</p>
+              <ul class="tech-list"><li>TypeScript</li><li>Local storage</li><li>Responsive UI</li></ul>
+              <div class="project-actions"><a href="https://nexus-silk-zeta.vercel.app" target="_blank" rel="noreferrer"><span data-i18n="liveDemo">Demo online</span> ↗</a><a href="https://github.com/MikaDazai/nexus" target="_blank" rel="noreferrer"><span data-i18n="repository">Repozytorium</span> ↗</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview preview-crypto"><div class="crypto-orbit"><span>₿</span></div><p>CRIPTO<br><strong>BIT</strong></p></div>
+            <div class="project-info">
+              <div class="project-topline"><p>02 / <span data-i18n="contentPlatform">Platforma treści</span></p><span>2025</span></div>
+              <h3>Cripto-Bit</h3>
+              <p data-i18n="cryptoDescription">Tworzyłem frontend ukraińskiej platformy o kryptowalutach, dbając o czytelność informacji rynkowych i materiałów dla początkujących.</p>
+              <ul class="tech-list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-actions"><a href="https://mikadazai.github.io/Cripto-Bit/" target="_blank" rel="noreferrer"><span data-i18n="liveDemo">Demo online</span> ↗</a><a href="https://github.com/MikaDazai/Cripto-Bit" target="_blank" rel="noreferrer"><span data-i18n="repository">Repozytorium</span> ↗</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview preview-film"><div class="film-poster"><small>PREMIERE</small><strong>REDLINE</strong><span>NO ESCAPE</span></div></div>
+            <div class="project-info">
+              <div class="project-topline"><p>03 / <span data-i18n="mediaInterface">Interfejs medialny</span></p><span>2026</span></div>
+              <h3>AI Film Platform</h3>
+              <p data-i18n="filmDescription">Opracowałem kinową koncepcję portalu z filmami AI: stronę główną, katalog, kolekcje i osobne widoki odtwarzania.</p>
+              <ul class="tech-list"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+              <div class="project-actions"><a href="https://mikadazai.github.io/-platform-film/index.html" target="_blank" rel="noreferrer"><span data-i18n="liveDemo">Demo online</span> ↗</a><a href="https://github.com/MikaDazai/-platform-film" target="_blank" rel="noreferrer"><span data-i18n="repository">Repozytorium</span> ↗</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview preview-night"><span class="road-line"></span><div class="night-copy"><small>DRIVE / 01</small><strong>NIGHT<br>RIDE</strong></div></div>
+            <div class="project-info">
+              <div class="project-topline"><p>04 / <span data-i18n="webExperiment">Eksperyment webowy</span></p><span>2026</span></div>
+              <h3>NIGHT-RIDE</h3>
+              <p data-i18n="nightRideDescription">Eksperymentowałem z wizualnym kierunkiem projektu o nocnej jeździe, skupiając się na klimacie, ruchu i interfejsie inspirowanym grami.</p>
+              <ul class="tech-list"><li>TypeScript</li><li>UI design</li><li>Web</li></ul>
+              <div class="project-actions"><a href="https://mikadazai.github.io/NIGHT-RIDE/" target="_blank" rel="noreferrer"><span data-i18n="liveDemo">Demo online</span> ↗</a><a href="https://github.com/MikaDazai/NIGHT-RIDE" target="_blank" rel="noreferrer"><span data-i18n="repository">Repozytorium</span> ↗</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="experience-strip reveal">
+          <p class="panel-label" data-i18n="additionalExperience">Dodatkowe doświadczenie</p>
+          <div class="experience-list">
+            <div><strong>BeatiMafia</strong><p data-i18n="beatiExperience">Administracja strony · aktualizacja katalogu · CMS · struktura kategorii i marek</p></div>
+            <div><strong>Flash Digital Agency <span class="archived-label" data-i18n="archived">Archiwalne</span></strong><p data-i18n="flashExperience">Praca nad stroną i identyfikacją wizualną startupu, który nie jest już aktywny.</p></div>
+          </div>
+          <a href="https://www.beautymafia.ua/" target="_blank" rel="noreferrer"><span data-i18n="visitWebsite">Odwiedź stronę</span> ↗</a>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section-shell">
+        <div class="contact-box reveal">
+          <p class="section-index">04 / <span data-i18n="contactLabel">Kontakt</span></p>
+          <h2 data-i18n="contactTitle">Zbudujmy coś przydatnego.</h2>
+          <p data-i18n="contactText">Szukam stażu, juniorskiej roli frontendowej i ciekawych projektów do współpracy.</p>
+          <div class="contact-actions"><a class="button button-primary" href="https://github.com/MikaDazai" target="_blank" rel="noreferrer"><span data-i18n="visitGithub">Zobacz GitHub</span> <span aria-hidden="true">↗</span></a><a class="button button-quiet" href="resume.pdf" download><span data-i18n="downloadCv">Pobierz CV</span> <span aria-hidden="true">↓</span></a></div>
+        </div>
       </section>
     </main>
-    <footer id="contacts" class="container">
-      <h3 data-i18n="contactsTitle">My contacts</h3>
-      <div class="contacts-grid">
-        <a class="contact-card" href="tel:+934894">
-          <span class="contact-label" data-i18n="contactPhoneLabel">Phone</span>
-          <span class="contact-value">934894</span>
-        </a>
-        <a class="contact-card" href="mailto:example@mail.com">
-          <span class="contact-label" data-i18n="contactEmailLabel">Email</span>
-          <span class="contact-value">example@mail.com</span>
-        </a>
-        <a class="contact-card" href="https://github.com/MikaDazai">
-          <span class="contact-label">GitHub</span>
-          <span class="contact-value">@MikaDazai</span>
-        </a>
-        <a class="contact-card" href="resume.pdf" download>
-          <span class="contact-label" data-i18n="contactCvLabel">Resume</span>
-          <span class="contact-value" data-i18n="contactCvValue">Download CV</span>
-        </a>
-        <a class="contact-card" href="#projects">
-          <span class="contact-label" data-i18n="contactProjectsLabel">Projects</span>
-          <span class="contact-value" data-i18n="contactProjectsValue">View my work</span>
-        </a>
-        <div class="contact-card contact-card-static">
-          <span class="contact-label" data-i18n="contactLocationLabel">Location</span>
-          <span class="contact-value" data-i18n="contactLocationValue">Poland</span>
-        </div>
-      </div>
-    </footer>
+    <footer class="footer section-shell"><p>© <span id="year"></span> Mykhailo Atamaniuk</p><p><span data-i18n="poland">Polska</span> · MikaDazai</p></footer>
     <script src="script.js"></script>
   </body>
 </html>
->>>>>>> ee17b878443f568bdaf1b3315379b18a54ee5d79:index.html
